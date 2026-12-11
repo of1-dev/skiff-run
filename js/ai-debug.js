@@ -320,7 +320,7 @@
       forceEncounter: forceEncounter,
       teleport: teleport,
       setSeed: setSeed,
-      version: ctx.VERSION || "0.9.41",
+      version: ctx.VERSION || "0.10.0",
     };
 
     if (typeof window !== "undefined") {
