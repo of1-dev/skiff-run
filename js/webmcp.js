@@ -22,7 +22,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
 
-  const VERSION = "0.9.24";
+  const VERSION = "0.10.0";
 
   /**
    * Ensure navigator.modelContext polyfill exists if not provided by browser/extension.
